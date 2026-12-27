@@ -1,13 +1,17 @@
 {
-  "generated": "2026-01-20T18:31:07.176783",
-  "version": "1.0.0",
+  "generated": "2026-12-26T21:16:16.107412",
+  "version": "1.1.0",
   "counts": {
     "etymologies": 4173462,
-    "languages": 19401,
+    "languages": 22396,
     "cognate_sets": 4981,
     "phoneme_entries": 105484,
     "linguistic_features": 76475,
-    "language_families": 0
+    "language_families": 245
+  },
+  "languages_by_level": {
+    "dialect": 13773,
+    "language": 8623
   },
   "etymology_by_type": {
     "borrowed": 231814,
@@ -26,7 +30,28 @@
     "etymology-db": 3753162,
     "lexibank": 420300
   },
-  "top_language_families": {},
+  "top_language_families": {
+    "Indo-European": 411304,
+    "Artificial Language": 9884,
+    "Tai-Kadai": 5288,
+    "Kartvelian": 640,
+    "Nakh-Daghestanian": 354,
+    "Atlantic-Congo": 55,
+    "Austronesian": 47,
+    "Yeniseian": 29,
+    "Mande": 23,
+    "Nilotic": 14,
+    "Central Sudanic": 10,
+    "Nuclear Trans New Guinea": 6,
+    "Sino-Tibetan": 6,
+    "Afro-Asiatic": 3,
+    "Austroasiatic": 3,
+    "Yam": 1,
+    "North Halmahera": 1,
+    "Koiarian": 1,
+    "Uto-Aztecan": 1,
+    "Bookkeeping": 1
+  },
   "confidence_distribution": {
     "high (>0.85)": 1992496,
     "medium (0.5-0.85)": 2180966,

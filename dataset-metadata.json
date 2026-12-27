@@ -1,7 +1,7 @@
 {
   "title": "Etymology Atlas: Global Language Relationships",
   "id": "lucassteuber/etymology-atlas",
-  "subtitle": "4.17M word relationships across 19,400+ languages",
+  "subtitle": "4.17M word relationships, with Glottolog 5.4 languages",
   "licenses": [
     {
       "name": "CC-BY-SA-3.0"
@@ -21,23 +21,27 @@
   "resources": [
     {
       "path": "etymologies.parquet",
-      "description": "4.17M etymological relationships between terms across 19,400+ languages. Core file with relationship types (inherited, borrowed, cognate, etc.), confidence scores, and language metadata."
+      "description": "4,173,462 relationships between words: 3,753,162 from Wiktionary through etymology-db and 420,300 IE-CoR cognate pairs, with type, rule-based confidence and source."
     },
     {
       "path": "languages.parquet",
-      "description": "19,401 languages from Glottolog: family trees, geographic coordinates, speaker counts, endangerment status."
+      "description": "22,396 Glottolog 5.4 entries: 8,623 languages and 13,773 dialects, with family, coordinates, endangerment status, ISO 639-3 code and PHOIBLE phoneme count."
+    },
+    {
+      "path": "language_families.parquet",
+      "description": "237 Glottolog 5.4 families and 8 filing groups, with their language and dialect counts."
     },
     {
       "path": "cognate_sets.parquet",
-      "description": "4,981 expert-annotated cognate groups from Lexibank IE-CoR (Indo-European Cognate Relationships benchmark)."
+      "description": "4,981 expert cognate sets from Lexibank IE-CoR (Indo-European Cognate Relationships)."
     },
     {
       "path": "phonemes.parquet",
-      "description": "105,484 PHOIBLE 2.0 phoneme entries with articulatory features (manner, place, voice) for 2,177 languages."
+      "description": "105,484 PHOIBLE 2.0 phoneme entries with segment class, tone, stress and syllabicity, for 2,176 glottocodes."
     },
     {
       "path": "linguistic_features.parquet",
-      "description": "76,475 WALS typological feature values (word order, tone, case marking, etc.)."
+      "description": "76,475 WALS values of 192 typological features for 2,659 languages."
     }
   ]
 }
